@@ -1,0 +1,23 @@
+# Node dependencies
+node_modules/
+
+# Build artifacts
+output/
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Operating system junk
+.DS_Store
+Thumbs.db
+
+# VS Code local settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
