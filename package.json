@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "serve": "cd wiki && tiddlywiki . --listen"
+    "serve": "cd wiki && tiddlywiki . --listen",
+    "build": "tiddlywiki wiki --output docs --render \"$:/core/save/all\" index.html text/plain"
   },
   "keywords": [],
   "author": "",
