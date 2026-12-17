@@ -3,10 +3,15 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "_buildComment": [
+  "The published wiki is hosted on GitHub Pages, which does not support TiddlyWeb synchronization.",
+  "Using $:/core/save/all includes server synchronization functionality, causing HTTP 405 errors when the browser attempts to save changes such as $:/StoryList.",
+  "Use $:/plugins/tiddlywiki/tiddlyweb/save/offline to generate a standalone HTML wiki without server synchronization.",
+  "Reference: https://github.com/TiddlyWiki/TiddlyWiki5/issues/2019"],
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "serve": "cd wiki && tiddlywiki . --listen",
-    "build": "tiddlywiki wiki --output docs --render \"$:/core/save/all\" index.html text/plain"
+    "build": "tiddlywiki wiki --output docs --render \"$:/plugins/tiddlywiki/tiddlyweb/save/offline\" index.html text/plain"
   },
   "keywords": [],
   "author": "",
