@@ -237,3 +237,26 @@ If the source repository is private, either make it public or use a different pu
 - [TiddlyWiki documentation](https://tiddlywiki.com/)
 - [TiddlyWiki on Node.js](https://tiddlywiki.com/static/TiddlyWiki%2520on%2520Node.js.html)
 - [GitHub Pages documentation](https://docs.github.com/en/pages)
+
+
+## TiddlyWiki Build Dependencies
+
+The project uses TiddlyWiki 5.4.1, installed through npm.
+
+The publishing build uses the TiddlyWeb offline template:
+
+`$:/plugins/tiddlywiki/tiddlyweb/save/offline`
+
+This template is included in the installed TiddlyWiki package
+and does not need to be downloaded separately.
+
+Local source:
+`node_modules/tiddlywiki/plugins/tiddlywiki/tiddlyweb/save-offline.tid`
+
+The package-lock.json file preserves the dependency version.
+
+Avoid modifying the template directly in node_modules,
+since npm may overwrite those changes.
+
+Upstream reference:
+https://github.com/TiddlyWiki/TiddlyWiki5/blob/master/plugins/tiddlywiki/tiddlyweb/save-offline.tid
