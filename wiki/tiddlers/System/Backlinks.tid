@@ -1,0 +1,22 @@
+title: $:/jtolle/ViewTemplate/Backlinks
+tags: $:/tags/ViewTemplate
+list-after: $:/core/ui/ViewTemplate/body
+type: text/vnd.tiddlywiki
+
+<$list filter="[<currentTiddler>!is[system]]" variable="page">
+
+<$list filter="[<page>backlinks[]!is[system]sort[title]]" variable="reference">
+
+<hr>
+
+''Referenced by:''
+
+</$list>
+
+<ul>
+<$list filter="[<page>backlinks[]!is[system]sort[title]]">
+<li><$link/></li>
+</$list>
+</ul>
+
+</$list>
