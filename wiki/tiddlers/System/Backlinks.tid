@@ -5,18 +5,18 @@ type: text/vnd.tiddlywiki
 
 <$list filter="[<currentTiddler>!is[system]]" variable="page">
 
-<$list filter="[<page>backlinks[]!is[system]sort[title]]" variable="reference">
+<$list filter="[<page>backlinks[]!is[system]limit[1]]" variable="hasBacklink">
 
 <hr>
 
 ''Referenced by:''
 
-</$list>
-
 <ul>
-<$list filter="[<page>backlinks[]!is[system]sort[title]]">
-<li><$link/></li>
+<$list filter="[<page>backlinks[]!is[system]sort[title]]" variable="reference">
+<li><$link to=<<reference>>><$text text=<<reference>>/></$link></li>
 </$list>
 </ul>
+
+</$list>
 
 </$list>
